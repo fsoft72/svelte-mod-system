@@ -25,7 +25,7 @@ export const system_domains_list = async ( _options?: any ) => {
 
 	/*=== f2c_end system_domains_list ===*/
 
-	return res.domains;
+	return res.data;
 };
 
 /**
@@ -45,7 +45,7 @@ export const system_domain_set = async ( code: string, _options?: LiWEFetcherOpt
 
 	/*=== f2c_end system_domain_set ===*/
 
-	return res.domain;
+	return res.data;
 };
 
 /**
@@ -67,7 +67,7 @@ export const system_admin_domain_add = async ( code: string, name: string, visib
 
 	/*=== f2c_end system_admin_domain_add ===*/
 
-	return res.domain;
+	return res.data;
 };
 
 /**
@@ -95,7 +95,7 @@ export const system_admin_domain_update = async ( id: string, code?: string, nam
 
 	/*=== f2c_end system_admin_domain_update ===*/
 
-	return res.domain;
+	return res.data;
 };
 
 /**
@@ -116,7 +116,7 @@ export const system_admin_domain_del = async ( id?: string, code?: string, _opti
 
 	/*=== f2c_end system_admin_domain_del ===*/
 
-	return res.id_domain;
+	return res.data;
 };
 
 /**
@@ -135,7 +135,7 @@ export const system_admin_domains_list = async ( _options?: any ) => {
 
 	/*=== f2c_end system_admin_domains_list ===*/
 
-	return res.domains;
+	return res.data;
 };
 
 /**
@@ -155,7 +155,7 @@ export const system_admin_theme_set = async ( changes?: any, _options?: LiWEFetc
 
 	/*=== f2c_end system_admin_theme_set ===*/
 
-	return res.theme;
+	return res.data;
 };
 
 /**
@@ -172,7 +172,7 @@ export const system_theme_get = async ( _options?: any ) => {
 
 	/*=== f2c_end system_theme_get ===*/
 
-	return res.theme;
+	return res.data;
 };
 
 /**
@@ -195,7 +195,7 @@ export const system_admin_reset_id = async ( id: string, new_id: string, collect
 
 	/*=== f2c_end system_admin_reset_id ===*/
 
-	return res.id;
+	return res.data;
 };
 
 /**
@@ -216,7 +216,7 @@ export const system_email_test = async ( email: string, _options?: LiWEFetcherOp
 
 	/*=== f2c_end system_email_test ===*/
 
-	return res.result;
+	return res.data;
 };
 
 /**
@@ -239,7 +239,7 @@ export const system_admin_permissions_list = async ( _options?: any ) => {
 
 	/*=== f2c_end system_admin_permissions_list ===*/
 
-	return res.permissions;
+	return res.data;
 };
 
 /**
@@ -256,7 +256,7 @@ export const system_domain_current = async ( _options?: any ) => {
 
 	/*=== f2c_end system_domain_current ===*/
 
-	return res.domain;
+	return res.data;
 };
 
 /**
@@ -280,7 +280,7 @@ export const system_domain_create_invite = async ( id_domain: string, expire: nu
 
 	/*=== f2c_end system_domain_create_invite ===*/
 
-	return res.token;
+	return res.data;
 };
 
 /**
@@ -299,5 +299,5 @@ export const system_uptime = async ( _options?: any ) => {
 
 	/*=== f2c_end system_uptime ===*/
 
-	return res.uptime;
+	return res.data;
 };
