@@ -5,7 +5,7 @@
 	import DataGrid, {
 		type DataGridAction,
 		type DataGridButton,
-		type DataGridRow,
+		type DataGridRow
 	} from '$liwe3/components/DataGrid.svelte';
 	import LocalizationStore from '$liwe3/stores/LocalizationStore.svelte';
 	import { onMount } from 'svelte';
@@ -16,7 +16,7 @@
 		system_admin_domain_add,
 		system_admin_domain_update,
 		system_admin_domains_list,
-		system_domain_create_invite,
+		system_domain_create_invite
 	} from '../actions';
 	import Modal from '$liwe3/components/Modal.svelte';
 	import SystemDomainEdit from './SystemDomainEdit.svelte';
@@ -47,7 +47,7 @@
 			onclick: async (row: any) => {
 				inv = await system_domain_create_invite(row.id);
 				inviteModalOpen = true;
-			},
+			}
 		},
 		{
 			id: 'edit',
@@ -57,7 +57,7 @@
 			onclick: (row: any) => {
 				currentRow = row;
 				editModalOpen = true;
-			},
+			}
 		},
 		{
 			id: 'delete',
@@ -67,8 +67,8 @@
 			onclick: (row: any) => {
 				currentRow = row;
 				deleteModalOpen = true;
-			},
-		},
+			}
+		}
 	];
 
 	let buttons: DataGridButton[] = [
@@ -80,8 +80,8 @@
 			onclick: () => {
 				currentRow = { id: '', code: '', name: '', visible: true };
 				editModalOpen = true;
-			},
-		},
+			}
+		}
 	];
 
 	const deleteDomain = async () => {
@@ -136,6 +136,7 @@
 
 				// if (res.error) return;
 			}}
+			disablePaginator={true}
 		/>
 		<Paginator
 			total={totRows}
